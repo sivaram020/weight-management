@@ -1,8 +1,15 @@
-# displaying the welcome note
-print("welcome to healthy life programme")
-# enter the user weight and length
-weight = int(input("enter the weight in kgs: "))
-length = int(input("enter the length in cms: "))
+from logic import BMI
+#displaying the user with warm welcome
+print("=========*******welcome to healthylife program********============")
 
-#display the weight and length
-print(f"your weight is {weight} kgs and length is {length} cms")
+#Taking user weight
+weight=float(input("Enter the wight in (kgs): "))
+
+#Taking user height
+height= float(input("Enter the height in (ms): "))
+
+#calling BMI function
+bmi=BMI(weight,height)
+
+#displaying his BMI
+print(f"Your BMI is {bmi}")
